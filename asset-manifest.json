@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fission-assignment/static/css/main.4af24bd2.css",
+    "main.js": "/fission-assignment/static/js/main.d11cd55d.js",
+    "static/js/453.9eec5c7a.chunk.js": "/fission-assignment/static/js/453.9eec5c7a.chunk.js",
+    "index.html": "/fission-assignment/index.html",
+    "main.4af24bd2.css.map": "/fission-assignment/static/css/main.4af24bd2.css.map",
+    "main.d11cd55d.js.map": "/fission-assignment/static/js/main.d11cd55d.js.map",
+    "453.9eec5c7a.chunk.js.map": "/fission-assignment/static/js/453.9eec5c7a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4af24bd2.css",
+    "static/js/main.d11cd55d.js"
+  ]
+}
